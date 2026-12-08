@@ -1,0 +1,65 @@
+ТЕСТ НӘТИЖЕЛЕРІ — Java 21 / JUnit 5
+
+Барлық 8 JUnit 5 тест сәтті өтті. Қате: 0.
+Негізгі және тест кластары Java 21 компиляторымен компиляцияланды.
+
+Ескерту: осы тексеру ортасында Maven Central доменіне Maven арқылы
+тікелей қосылу мүмкін болмады. Сондықтан mvn test аяқталмады.
+Тесттер JUnit Platform Console Standalone 1.11.4 арқылы орындалды.
+Өз компьютеріңізде Maven мен интернет қолжетімді болса, mvn test орындаңыз.
+
+=== Нақты JUnit консоль нәтижесі ===
+
+Thanks for using JUnit! Support its development at https://junit.org/sponsoring
+
+╷
+├─ JUnit Platform Suite ✔
+├─ JUnit Jupiter ✔
+│  └─ ProductServiceTest ✔
+│     ├─ calculatesStatistics() ✔
+│     ├─ addsProduct() ✔
+│     ├─ rejectsInvalidFields() ✔
+│     ├─ rejectsDuplicateCode() ✔
+│     ├─ sortsProducts() ✔
+│     ├─ rejectsNegativePrice() ✔
+│     ├─ reportsBadCsvLine() ✔
+│     └─ savesAndLoadsProducts() ✔
+└─ JUnit Vintage ✔
+
+Test run finished after 172 ms
+[         4 containers found      ]
+[         0 containers skipped    ]
+[         4 containers started    ]
+[         0 containers aborted    ]
+[         4 containers successful ]
+[         0 containers failed     ]
+[         8 tests found           ]
+[         0 tests skipped         ]
+[         8 tests started         ]
+[         0 tests aborted         ]
+[         8 tests successful      ]
+[         0 tests failed          ]
+
+
+=== Maven әрекетінің нақты нәтижесі ===
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------------< catalog:product-catalog >-----------------------
+[INFO] Building product-catalog 1.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.486 s
+[INFO] Finished at: 2026-12-08T18:36:35+05:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Plugin org.apache.maven.plugins:maven-resources-plugin:3.3.1 or one of its dependencies could not be resolved:
+[ERROR] 	The following artifacts could not be resolved: org.apache.maven.plugins:maven-resources-plugin:pom:3.3.1 (absent): Could not transfer artifact org.apache.maven.plugins:maven-resources-plugin:pom:3.3.1 from/to central (https://repo.maven.apache.org/maven2): repo.maven.apache.org: Temporary failure in name resolution
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/PluginResolutionException
